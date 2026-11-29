@@ -41,7 +41,7 @@ specs/
 
 ## Status
 
-- [ ] Constitution
+- [x] Constitution
 - [ ] Specify
 - [ ] Plan (arquitetura e stack)
 - [ ] Tasks

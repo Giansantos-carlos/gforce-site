@@ -1,50 +1,57 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# GForce System Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Simplicidade Acima de Tudo (YAGNI)
+Toda solução deve ser a mais simples possível que resolve o problema. Abstrações,
+camadas extras ou "preparação para o futuro" só são permitidas quando há uma
+necessidade concreta e atual. Overengineering é tratado como defeito, não como
+qualidade.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Desktop-First (Mobile Fora de Escopo)
+O site é projetado e otimizado para uso em desktop. Suporte a telas mobile não é
+um requisito nesta fase do projeto — não se exige nem se testa comportamento
+responsivo em telas pequenas. Esta é uma decisão de escopo, revisável no futuro,
+não uma falha de qualidade.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Performance
+Páginas devem carregar rapidamente. Imagens e demais assets devem ser otimizados
+antes de entrar no repositório (compressão, formatos adequados, lazy loading
+quando aplicável).
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Acessibilidade Básica
+Contraste de cores adequado (mínimo AA), navegação por teclado funcional em
+elementos interativos, e texto alternativo (`alt`) em todas as imagens
+informativas.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Nenhum Dado Sensível no Código (NON-NEGOTIABLE)
+Chaves de API, senhas, tokens ou qualquer outro segredo NUNCA são commitados no
+repositório. O deploy é feito em um provedor como a Vercel; variáveis sensíveis
+devem ser configuradas como variáveis de ambiente na plataforma de deploy, nunca
+hardcoded no código-fonte.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Restrições Técnicas
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+O projeto é um site **estático**: nenhum backend ou servidor de aplicação roda em
+produção. O build final deve ser um conjunto de arquivos estáticos (HTML/CSS/JS)
+prontos para deploy direto em um provedor como a Vercel. O framework de UI
+obrigatório é o **React**; qualquer biblioteca adicional deve se justificar frente
+ao Princípio I (Simplicidade).
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+## Fluxo de Trabalho
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+Nenhum commit vai direto na `main` — mesmo sendo um projeto solo, todo trabalho
+passa por Pull Request. Antes de qualquer commit, lint e build precisam passar
+localmente. O repositório terá uma esteira de CI simples (lint + build + testes)
+que roda em cada PR; PRs só podem ser mergeados com a esteira verde.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+Esta constitution tem precedência sobre qualquer outra prática ou preferência
+pontual durante o desenvolvimento. Somente o mantenedor do projeto (Gian) aprova
+emendas a este documento. Mudanças seguem versionamento semântico: MAJOR para
+remoção/redefinição incompatível de princípios, MINOR para novos princípios ou
+seções, PATCH para clarificações e correções de texto. Toda emenda atualiza a data
+de "Last Amended" abaixo.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-11-29 | **Last Amended**: 2026-11-29
