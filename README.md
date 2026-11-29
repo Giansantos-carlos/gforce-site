@@ -42,7 +42,7 @@ specs/
 ## Status
 
 - [x] Constitution
-- [ ] Specify
+- [x] Specify — [001-portfolio-landing-page](specs/001-portfolio-landing-page/spec.md)
 - [ ] Plan (arquitetura e stack)
 - [ ] Tasks
 - [ ] Implement
