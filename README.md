@@ -44,5 +44,5 @@ specs/
 - [x] Constitution
 - [x] Specify — [001-portfolio-landing-page](specs/001-portfolio-landing-page/spec.md)
 - [x] Plan — [plan.md](specs/001-portfolio-landing-page/plan.md) (React + TypeScript + Vite, deploy Vercel)
-- [ ] Tasks
+- [x] Tasks — [tasks.md](specs/001-portfolio-landing-page/tasks.md) (34 tarefas, 4 user stories)
 - [ ] Implement
