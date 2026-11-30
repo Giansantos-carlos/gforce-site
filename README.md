@@ -45,4 +45,13 @@ specs/
 - [x] Specify — [001-portfolio-landing-page](specs/001-portfolio-landing-page/spec.md)
 - [x] Plan — [plan.md](specs/001-portfolio-landing-page/plan.md) (React + TypeScript + Vite, deploy Vercel)
 - [x] Tasks — [tasks.md](specs/001-portfolio-landing-page/tasks.md) (34 tarefas, 4 user stories)
-- [ ] Implement
+- [x] Implement — 33/34 tarefas feitas; falta só T034 (conectar o repo a um projeto Vercel, exige acesso à sua conta)
+
+## Rodando localmente
+
+```bash
+npm install
+npm run dev     # http://localhost:5173
+npm run test    # Vitest + React Testing Library
+npm run build   # build estático em dist/
+```

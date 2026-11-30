@@ -1,0 +1,22 @@
+import ChessAccent from './ChessAccent'
+
+function Hero() {
+  return (
+    <section id="sobre" className="section hero">
+      <h1>
+        Olá, eu sou <span className="accent">Gian</span>
+      </h1>
+      <p className="hero-bio">
+        Desenvolvedor de software com <strong>10+ anos</strong> de experiência
+        em desenvolvimento e arquitetura de sistemas, atuando sob a marca{' '}
+        <strong>GForce System</strong>. Fora do código, sou jogador de xadrez.
+      </p>
+      <a href="#contato" className="btn btn-primary">
+        Fale Comigo
+      </a>
+      <ChessAccent />
+    </section>
+  )
+}
+
+export default Hero

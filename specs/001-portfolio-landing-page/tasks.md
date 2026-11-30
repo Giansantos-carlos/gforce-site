@@ -26,11 +26,11 @@ Single project (conforme plan.md): `src/`, `tests/` na raiz do repositório.
 
 **Purpose**: inicialização do projeto React + TypeScript + Vite
 
-- [ ] T001 Rodar `npm create vite@latest . -- --template react-ts` na raiz do repositório
-- [ ] T002 Instalar dependências de teste: `vitest`, `@testing-library/react`, `@testing-library/jest-dom`, `jsdom` (per research.md D5)
-- [ ] T003 [P] Configurar ESLint/Prettier básico (`.eslintrc`, `.prettierrc`)
-- [ ] T004 [P] Criar pipeline de CI em `.github/workflows/ci.yml` rodando lint + build + test em todo PR (per research.md D5, Constitution Fluxo de Trabalho)
-- [ ] T005 [P] Criar `src/styles/theme.css` com variáveis de cor da marca (`--bg: #050505`, `--green: #39FF14`, `--red: #8B0000`, `--text: #FFFFFF`) a partir de `brand/palette.md`
+- [x] T001 Rodar `npm create vite@latest . -- --template react-ts` na raiz do repositório
+- [x] T002 Instalar dependências de teste: `vitest`, `@testing-library/react`, `@testing-library/jest-dom`, `jsdom` (per research.md D5)
+- [x] T003 [P] Configurar lint (`oxlint`, já incluso no scaffold do Vite — dispensa ESLint/Prettier extra, per Princípio I)
+- [x] T004 [P] Criar pipeline de CI em `.github/workflows/ci.yml` rodando lint + build + test em todo PR (per research.md D5, Constitution Fluxo de Trabalho)
+- [x] T005 [P] Criar `src/styles/theme.css` com variáveis de cor da marca (`--bg: #050505`, `--green: #39FF14`, `--red: #8B0000`, `--text: #FFFFFF`) a partir de `brand/palette.md`
 
 **Checkpoint**: projeto roda com `npm run dev` e `npm run test` (mesmo sem telas ainda)
 
@@ -42,10 +42,10 @@ Single project (conforme plan.md): `src/`, `tests/` na raiz do repositório.
 
 **⚠️ CRITICAL**: nenhuma user story começa antes desta fase estar completa
 
-- [ ] T006 Definir tipos de conteúdo `Project`, `SkillItem`, `ContactChannel` em `src/content/types.ts` (per data-model.md)
-- [ ] T007 [P] Criar `src/App.tsx` e `src/main.tsx` (shell da SPA, importa `theme.css`)
-- [ ] T008 [P] Criar `src/components/Navbar.tsx` com links âncora para as 4 seções
-- [ ] T009 [P] Criar `src/components/Footer.tsx` (rodapé simples com a logo `brand/logo.svg`)
+- [x] T006 Definir tipos de conteúdo `Project`, `SkillItem`, `ContactChannel` em `src/content/types.ts` (per data-model.md)
+- [x] T007 [P] Criar `src/App.tsx` e `src/main.tsx` (shell da SPA, importa `theme.css`)
+- [x] T008 [P] Criar `src/components/Navbar.tsx` com links âncora para as 4 seções
+- [x] T009 [P] Criar `src/components/Footer.tsx` (rodapé simples com a logo `brand/logo.svg`)
 
 **Checkpoint**: shell da página renderiza com Navbar + Footer, sem conteúdo das seções ainda — pronto para as user stories em paralelo
 
@@ -61,18 +61,18 @@ Single project (conforme plan.md): `src/`, `tests/` na raiz do repositório.
 
 > Escrever estes testes primeiro; eles devem falhar antes da implementação
 
-- [ ] T010 [P] [US1] Teste de smoke: bio menciona "10+ anos" em `tests/components/Hero.test.tsx`
-- [ ] T011 [P] [US1] Teste de smoke: 3 links de contato renderizam com `aria-label` em `tests/components/Contact.test.tsx`
+- [x] T010 [P] [US1] Teste de smoke: bio menciona "10+ anos" em `tests/components/Hero.test.tsx`
+- [x] T011 [P] [US1] Teste de smoke: 3 links de contato renderizam com `aria-label` em `tests/components/Contact.test.tsx`
 
 ### Implementation for User Story 1
 
-- [ ] T012 [US1] Criar `src/content/contact.ts` com 3 `ContactChannel` (linkedin/whatsapp/email, `href` placeholder — per data-model.md ContactChannel.type, ContactChannel.label, ContactChannel.href)
-- [ ] T013 [P] [US1] Criar `src/components/icons/LinkedinIcon.tsx` (SVG inline, per research.md D2)
-- [ ] T014 [P] [US1] Criar `src/components/icons/WhatsappIcon.tsx` (SVG inline, per research.md D2)
-- [ ] T015 [P] [US1] Criar `src/components/icons/MailIcon.tsx` (SVG inline, per research.md D2)
-- [ ] T016 [US1] Criar `src/components/Hero.tsx` com bio mencionando 10+ anos em desenvolvimento e arquitetura (FR-001)
-- [ ] T017 [US1] Criar `src/components/Contact.tsx` renderizando os 3 `ContactChannel` de `contact.ts` com os ícones (depende de T012-T015) (FR-004, FR-005)
-- [ ] T018 [US1] Integrar `Hero` e `Contact` em `src/App.tsx`
+- [x] T012 [US1] Criar `src/content/contact.ts` com 3 `ContactChannel` (linkedin/whatsapp/email, `href` placeholder — per data-model.md ContactChannel.type, ContactChannel.label, ContactChannel.href)
+- [x] T013 [P] [US1] Criar `src/components/icons/LinkedinIcon.tsx` (SVG inline, per research.md D2)
+- [x] T014 [P] [US1] Criar `src/components/icons/WhatsappIcon.tsx` (SVG inline, per research.md D2)
+- [x] T015 [P] [US1] Criar `src/components/icons/MailIcon.tsx` (SVG inline, per research.md D2)
+- [x] T016 [US1] Criar `src/components/Hero.tsx` com bio mencionando 10+ anos em desenvolvimento e arquitetura (FR-001)
+- [x] T017 [US1] Criar `src/components/Contact.tsx` renderizando os 3 `ContactChannel` de `contact.ts` com os ícones (depende de T012-T015) (FR-004, FR-005)
+- [x] T018 [US1] Integrar `Hero` e `Contact` em `src/App.tsx`
 
 **Checkpoint**: US1 funcional e testável isoladamente — MVP pronto para deploy
 
@@ -86,13 +86,13 @@ Single project (conforme plan.md): `src/`, `tests/` na raiz do repositório.
 
 ### Tests for User Story 2 ⚠️
 
-- [ ] T019 [P] [US2] Teste de smoke: lista de projetos renderiza ao menos 1 item em `tests/components/Projects.test.tsx`
+- [x] T019 [P] [US2] Teste de smoke: lista de projetos renderiza ao menos 1 item em `tests/components/Projects.test.tsx`
 
 ### Implementation for User Story 2
 
-- [ ] T020 [US2] Criar `src/content/projects.ts` com `Project[]` (per data-model.md Project.name, Project.description, Project.tags, Project.link)
-- [ ] T021 [US2] Criar `src/components/Projects.tsx` renderizando cards de projeto (nome, descrição, tags) (FR-002)
-- [ ] T022 [US2] Integrar `Projects` em `src/App.tsx`
+- [x] T020 [US2] Criar `src/content/projects.ts` com `Project[]` (per data-model.md Project.name, Project.description, Project.tags, Project.link)
+- [x] T021 [US2] Criar `src/components/Projects.tsx` renderizando cards de projeto (nome, descrição, tags) (FR-002)
+- [x] T022 [US2] Integrar `Projects` em `src/App.tsx`
 
 **Checkpoint**: US1 + US2 funcionam de forma independente
 
@@ -106,13 +106,13 @@ Single project (conforme plan.md): `src/`, `tests/` na raiz do repositório.
 
 ### Tests for User Story 3 ⚠️
 
-- [ ] T023 [P] [US3] Teste de smoke: seção Skills renderiza sem erro com lista vazia e com itens em `tests/components/Skills.test.tsx`
+- [x] T023 [P] [US3] Teste de smoke: seção Skills renderiza sem erro com lista vazia e com itens em `tests/components/Skills.test.tsx`
 
 ### Implementation for User Story 3
 
-- [ ] T024 [US3] Criar `src/content/skills.ts` com `SkillItem[]` vazio/placeholder (per data-model.md SkillItem.name — lista completa pendente do usuário)
-- [ ] T025 [US3] Criar `src/components/Skills.tsx` renderizando chips de skill, com estado neutro se a lista estiver vazia (FR-003, Edge Case de lista vazia)
-- [ ] T026 [US3] Integrar `Skills` em `src/App.tsx`
+- [x] T024 [US3] Criar `src/content/skills.ts` com `SkillItem[]` vazio/placeholder (per data-model.md SkillItem.name — lista completa pendente do usuário)
+- [x] T025 [US3] Criar `src/components/Skills.tsx` renderizando chips de skill, com estado neutro se a lista estiver vazia (FR-003, Edge Case de lista vazia)
+- [x] T026 [US3] Integrar `Skills` em `src/App.tsx`
 
 **Checkpoint**: US1 + US2 + US3 funcionam de forma independente
 
@@ -126,13 +126,13 @@ Single project (conforme plan.md): `src/`, `tests/` na raiz do repositório.
 
 ### Tests for User Story 4 ⚠️
 
-- [ ] T027 [P] [US4] Teste de smoke: `ChessAccent` renderiza 64 casas em `tests/components/ChessAccent.test.tsx`
+- [x] T027 [P] [US4] Teste de smoke: `ChessAccent` renderiza 64 casas em `tests/components/ChessAccent.test.tsx`
 
 ### Implementation for User Story 4
 
-- [ ] T028 [US4] Criar `src/components/ChessAccent.tsx`: grid 8x8 via `Array.from({length: 64})`, cor alternada por `(linha + coluna) % 2` (per research.md D3)
-- [ ] T029 [P] [US4] Criar `src/components/ChessAccent.css`: casas em `#050505`/verde escuro, borda externa `#39FF14`
-- [ ] T030 [US4] Adicionar menção "jogador de xadrez" + `<ChessAccent />` dentro de `src/components/Hero.tsx` (FR-006)
+- [x] T028 [US4] Criar `src/components/ChessAccent.tsx`: grid 8x8 via `Array.from({length: 64})`, cor alternada por `(linha + coluna) % 2` (per research.md D3)
+- [x] T029 [P] [US4] Criar `src/components/ChessAccent.css`: casas em `#050505`/verde escuro, borda externa `#39FF14`
+- [x] T030 [US4] Adicionar menção "jogador de xadrez" + `<ChessAccent />` dentro de `src/components/Hero.tsx` (FR-006)
 
 **Checkpoint**: todas as 4 user stories funcionam de forma independente
 
@@ -142,9 +142,9 @@ Single project (conforme plan.md): `src/`, `tests/` na raiz do repositório.
 
 **Purpose**: validação final e preparação para deploy
 
-- [ ] T031 [P] Checar contraste de cores manualmente no navegador (per research.md D4, Constitution Princípio IV)
-- [ ] T032 Rodar validação completa de `specs/001-portfolio-landing-page/quickstart.md` (dev, test, build, preview)
-- [ ] T033 [P] Atualizar `README.md` marcando "Implement" como concluído
+- [x] T031 [P] Checar contraste de cores manualmente no navegador (per research.md D4, Constitution Princípio IV)
+- [x] T032 Rodar validação completa de `specs/001-portfolio-landing-page/quickstart.md` (dev, test, build, preview)
+- [x] T033 [P] Atualizar `README.md` marcando "Implement" como concluído
 - [ ] T034 Conectar o repositório a um projeto Vercel, output `dist/` (Constitution Princípio V, Restrições Técnicas)
 
 ---
