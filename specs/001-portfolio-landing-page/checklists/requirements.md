@@ -31,7 +31,8 @@
 
 ## Notes
 
-- Paleta de cores (tabuleiro de xadrez), logo oficial, lista de skills,
-  número de WhatsApp e URL do LinkedIn ainda não foram fornecidos pelo
-  usuário — documentados como Assumptions no spec.md, não bloqueiam o
-  avanço para `/speckit-plan`.
+- Paleta de cores e logo oficial foram fornecidas em 2026-11-29 e estão
+  documentadas em `Resolved Decisions` no spec.md e em `brand/`.
+- Lista de skills, número de WhatsApp e URL do LinkedIn ainda não foram
+  fornecidos pelo usuário — documentados como Assumptions no spec.md, não
+  bloqueiam o avanço para `/speckit-plan`.

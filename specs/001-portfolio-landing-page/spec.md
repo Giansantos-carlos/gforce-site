@@ -162,13 +162,20 @@ marca, próximo a um texto que menciona o hobby.
 - **SC-004**: Um visitante consegue identificar que Gian joga xadrez apenas
   observando a seção sobre, sem precisar de texto adicional fora da página.
 
+## Resolved Decisions
+
+- **Paleta de cores** (definida em 2026-11-29, documentada em
+  [`brand/palette.md`](../../brand/palette.md)): fundo predominante preto
+  (`#050505`), destaque em verde neon (`#39FF14`), botões principais em
+  vermelho sangue (`#8B0000`), texto em branco (`#FFFFFF`). Aplica-se ao site
+  como um todo, incluindo as cores do tabuleiro de xadrez (FR-006).
+- **Logo oficial** (fornecida em 2026-11-29, salva em
+  [`brand/logo.svg`](../../brand/logo.svg)): hexágono branco com a letra "G"
+  centralizada, acompanhado do wordmark "GFORCE SYSTEM" em duas linhas.
+  Substitui a logo provisória usada anteriormente (FR-007).
+
 ## Assumptions
 
-- A paleta de cores oficial para o tabuleiro de xadrez será fornecida pelo
-  usuário; até lá, usa-se a paleta atual da marca (roxo/vermelho) como
-  placeholder.
-- A nova logo oficial será fornecida pelo usuário como arquivo de imagem/
-  vetor; até a entrega, mantém-se a logo provisória já existente no projeto.
 - A lista completa de skills será fornecida pelo usuário em etapa posterior; a
   seção deve ser estruturada para crescer sem mudança de layout.
 - O número de WhatsApp e a URL do LinkedIn serão fornecidos pelo usuário; até
