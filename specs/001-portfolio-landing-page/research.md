@@ -94,3 +94,36 @@ variables já resolve. Alinhado ao Princípio I.
 **Alternatives considered**: Tailwind CSS (rejeitado — dependência extra sem
 ganho claro numa paleta fixa de 4 cores); styled-components (rejeitado —
 runtime CSS-in-JS adiciona peso de bundle sem necessidade).
+
+## D7: Observabilidade (visitas, cliques, alertas)
+
+**Decision**: `@vercel/analytics` (`<Analytics />` montado em `main.tsx` para
+page views automáticos; função `track()` chamada no CTA do Hero
+(`cta_click`) e em cada ícone de contato (`contact_click`, com o tipo do
+canal como propriedade). Dados ficam disponíveis na aba **Analytics** do
+dashboard da Vercel, sem nenhum backend próprio.
+
+**Rationale**: o site já será hospedado na Vercel; `@vercel/analytics` é só
+um script client-side que fala com o endpoint `/_vercel/insights/*` já
+servido pela própria plataforma — não introduz servidor, banco de dados nem
+variável de ambiente nova, mantendo o Princípio V e a Restrição Técnica de
+"sem backend". Suporta eventos customizados (`track()`) sem código adicional
+de infraestrutura.
+
+**Sobre "alertas" e "logs"**: um site estático não tem servidor de aplicação
+gerando logs tradicionais. Duas peças ficam fora do código e são configuração
+de conta/produto, feitas por Gian após o deploy:
+- **Logs de requisição**: a própria Vercel já expõe isso no dashboard do
+  projeto (aba "Logs"), sem nenhuma configuração extra.
+- **Alertas** (ex: avisar se o site cair, ou notificar falha de deploy): a
+  Vercel tem integrações nativas de notificação (Slack/e-mail) em
+  Project Settings → Notifications; para alerta de uptime/tráfego, a opção
+  mais simples e gratuita é um monitor externo como o UptimeRobot, apontando
+  para a URL pública do site. Nenhuma das duas precisa de código — é
+  configuração feita direto nos painéis das ferramentas.
+
+**Alternatives considered**: Google Analytics / Plausible / PostHog
+(rejeitados — exigiriam conta, script e, em alguns casos, banner de cookies
+separados; `@vercel/analytics` já vem "de graça" por estarmos na Vercel);
+backend próprio de logging/alertas (rejeitado — violaria diretamente a
+Restrição Técnica de "sem backend" e o Princípio I).

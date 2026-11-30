@@ -1,3 +1,4 @@
+import { track } from '@vercel/analytics'
 import ChessAccent from './ChessAccent'
 
 function Hero() {
@@ -11,7 +12,11 @@ function Hero() {
         em desenvolvimento e arquitetura de sistemas, atuando sob a marca{' '}
         <strong>GForce System</strong>. Fora do código, sou jogador de xadrez.
       </p>
-      <a href="#contato" className="btn btn-primary">
+      <a
+        href="#contato"
+        className="btn btn-primary"
+        onClick={() => track('cta_click', { location: 'hero' })}
+      >
         Fale Comigo
       </a>
       <ChessAccent />

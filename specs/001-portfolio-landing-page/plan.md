@@ -15,9 +15,10 @@ Marca (logo + paleta) já definida em `brand/`.
 
 **Language/Version**: TypeScript 5.x + React 18
 
-**Primary Dependencies**: React, React DOM. Nenhuma lib de UI, ícones ou xadrez
-— ícones de contato e tabuleiro de xadrez são implementados como SVG/CSS
-próprios (ver Research, decisões D2 e D3).
+**Primary Dependencies**: React, React DOM, `@vercel/analytics` (observabilidade,
+ver Research D7). Nenhuma lib de UI, ícones ou xadrez — ícones de contato e
+tabuleiro de xadrez são implementados como SVG/CSS próprios (ver Research,
+decisões D2 e D3).
 
 **Storage**: N/A (site estático, sem persistência; conteúdo vive em arquivos
 TS/constantes no próprio código)
