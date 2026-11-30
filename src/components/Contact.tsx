@@ -1,3 +1,4 @@
+import { track } from '@vercel/analytics'
 import { contactChannels } from '../content/contact'
 import LinkedinIcon from './icons/LinkedinIcon'
 import MailIcon from './icons/MailIcon'
@@ -25,6 +26,7 @@ function Contact() {
               target={channel.type === 'email' ? undefined : '_blank'}
               rel={channel.type === 'email' ? undefined : 'noreferrer'}
               className="contact-icon"
+              onClick={() => track('contact_click', { channel: channel.type })}
             >
               <Icon />
             </a>
