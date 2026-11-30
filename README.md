@@ -43,6 +43,6 @@ specs/
 
 - [x] Constitution
 - [x] Specify — [001-portfolio-landing-page](specs/001-portfolio-landing-page/spec.md)
-- [ ] Plan (arquitetura e stack)
+- [x] Plan — [plan.md](specs/001-portfolio-landing-page/plan.md) (React + TypeScript + Vite, deploy Vercel)
 - [ ] Tasks
 - [ ] Implement
