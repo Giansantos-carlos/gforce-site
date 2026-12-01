@@ -12,13 +12,24 @@ function Hero() {
         em desenvolvimento e arquitetura de sistemas, atuando sob a marca{' '}
         <strong>GForce System</strong>. Fora do código, sou jogador de xadrez.
       </p>
-      <a
-        href="#contato"
-        className="btn btn-primary"
-        onClick={() => track('cta_click', { location: 'hero' })}
-      >
-        Fale Comigo
-      </a>
+      <div className="hero-actions">
+        <a
+          href="#contato"
+          className="btn btn-primary"
+          onClick={() => track('cta_click', { location: 'hero' })}
+        >
+          Fale Comigo
+        </a>
+        <a
+          href="https://chess-web-beryl.vercel.app/"
+          target="_blank"
+          rel="noreferrer"
+          className="btn btn-outline"
+          onClick={() => track('play_chess_click', { location: 'hero' })}
+        >
+          Vamos Jogar ♟
+        </a>
+      </div>
       <ChessAccent />
     </section>
   )
