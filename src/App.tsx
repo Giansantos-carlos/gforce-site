@@ -3,6 +3,7 @@ import Footer from './components/Footer'
 import Hero from './components/Hero'
 import Navbar from './components/Navbar'
 import Projects from './components/Projects'
+import Roadmap from './components/Roadmap'
 import Skills from './components/Skills'
 import './App.css'
 
@@ -14,6 +15,7 @@ function App() {
         <Hero />
         <Projects />
         <Skills />
+        <Roadmap />
         <Contact />
       </main>
       <Footer />

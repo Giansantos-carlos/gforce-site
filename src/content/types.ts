@@ -16,3 +16,9 @@ export interface ContactChannel {
   label: string
   href: string
 }
+
+export interface RoadmapTopic {
+  title: string
+  status: string
+  items: string[]
+}

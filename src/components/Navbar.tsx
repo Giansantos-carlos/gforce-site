@@ -2,6 +2,7 @@ const links = [
   { href: '#sobre', label: 'Sobre' },
   { href: '#projetos', label: 'Projetos' },
   { href: '#skills', label: 'Skills' },
+  { href: '#roadmap', label: 'Roadmap' },
   { href: '#contato', label: 'Fale Comigo' },
 ]
 
