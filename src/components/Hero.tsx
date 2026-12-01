@@ -10,7 +10,11 @@ function Hero() {
       <p className="hero-bio">
         Desenvolvedor de software com <strong>10+ anos</strong> de experiência
         em desenvolvimento e arquitetura de sistemas, atuando sob a marca{' '}
-        <strong>GForce System</strong>. Fora do código, sou jogador de xadrez.
+        <strong>GForce System</strong>. <strong>Senior Backend Engineer</strong>,{' '}
+        <strong>Senior AI Engineer</strong>, Arquiteto de Sistemas e{' '}
+        <strong>People Manager</strong> — já construí sistemas de pagamentos e
+        pedidos que processam mais de <strong>100 milhões de pedidos/mês</strong>.
+        Fora do código, sou jogador de xadrez.
       </p>
       <div className="hero-actions">
         <a
