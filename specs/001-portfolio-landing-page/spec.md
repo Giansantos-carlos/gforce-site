@@ -173,11 +173,16 @@ marca, próximo a um texto que menciona o hobby.
   [`brand/logo.svg`](../../brand/logo.svg)): hexágono branco com a letra "G"
   centralizada, acompanhado do wordmark "GFORCE SYSTEM" em duas linhas.
   Substitui a logo provisória usada anteriormente (FR-007).
+- **Lista de skills** (fornecida em 2026-12-01): Rust, Java, Python, Spring,
+  Kafka, AWS, GCP, New Relic, Sistemas Distribuídos, Observabilidade,
+  Arquitetura de Sistemas, Engenharia de IA e Gestão de Pessoas — populada em
+  `src/content/skills.ts`. Cargos e escala de atuação (Senior Backend/AI
+  Engineer, Arquiteto de Sistemas, People Manager, 100M+ pedidos/mês) foram
+  incorporados à bio em `Hero.tsx` em vez da lista de skills, por se tratarem
+  de papéis/conquistas e não competências técnicas pontuais.
 
 ## Assumptions
 
-- A lista completa de skills será fornecida pelo usuário em etapa posterior; a
-  seção deve ser estruturada para crescer sem mudança de layout.
 - O número de WhatsApp e a URL do LinkedIn serão fornecidos pelo usuário; até
   lá, usam-se valores de placeholder claramente marcados como pendentes.
 - O xadrez é tratado como um destaque visual/pessoal (bio), não uma
