@@ -185,55 +185,157 @@
 }
 
 /* Roadmap */
-.roadmap-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
+.roadmap-stack {
+  display: flex;
+  flex-direction: column;
   gap: 24px;
 }
 
-.roadmap-card {
-  padding: 28px;
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  background: var(--bg-alt);
-  text-align: left;
-  transition: transform 0.2s, border-color 0.2s;
-}
-
-.roadmap-card:hover {
-  transform: translateY(-4px);
-  border-color: var(--green);
-}
-
-.roadmap-card-header {
+.roadmap-diagram {
+  position: relative;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  margin-bottom: 16px;
+  justify-content: center;
+  gap: 48px;
+  padding: 24px 0;
 }
 
-.roadmap-card-header h3 {
-  font-size: 19px;
+.roadmap-connectors {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.roadmap-col {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 300px;
+  position: relative;
+}
+
+.roadmap-central {
+  position: relative;
+  flex-shrink: 0;
+  width: 170px;
+  padding: 16px;
+  border: 1px solid var(--green);
+  border-radius: 12px;
+  background: var(--bg-alt);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.roadmap-number {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--green);
+  letter-spacing: 0.08em;
+}
+
+.roadmap-central h3 {
+  font-size: 17px;
   margin: 0;
 }
 
 .roadmap-status {
-  font-size: 11px;
+  font-size: 10px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  padding: 4px 10px;
+  padding: 3px 10px;
   border-radius: 999px;
   background: rgba(139, 0, 0, 0.25);
   color: #ff8080;
   white-space: nowrap;
 }
 
-.roadmap-items {
+.roadmap-item {
+  position: relative;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-alt);
+  overflow: hidden;
+}
+
+.roadmap-item--open {
+  border-color: var(--green);
+}
+
+.roadmap-item-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: transparent;
+  border: none;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  text-align: left;
+}
+
+.roadmap-item-chevron {
+  color: var(--green);
+  font-weight: 700;
+}
+
+.roadmap-item-body {
+  padding: 0 16px 16px;
+}
+
+.roadmap-item-body p {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin: 0 0 12px;
+}
+
+.roadmap-item-tags {
   display: flex;
   flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.roadmap-tag {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(57, 255, 20, 0.1);
+  color: var(--green);
+}
+
+.roadmap-resources {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.roadmap-resource {
+  display: flex;
+  align-items: center;
   gap: 8px;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 12px;
+  color: var(--text);
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.roadmap-resource:hover {
+  border-color: var(--green);
+  color: var(--green);
 }
 
 /* Buttons */
