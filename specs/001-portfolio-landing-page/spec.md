@@ -173,13 +173,15 @@ marca, próximo a um texto que menciona o hobby.
   [`brand/logo.svg`](../../brand/logo.svg)): hexágono branco com a letra "G"
   centralizada, acompanhado do wordmark "GFORCE SYSTEM" em duas linhas.
   Substitui a logo provisória usada anteriormente (FR-007).
+- **Contato real** (fornecido em 2026-12-01, em `src/content/contact.ts`):
+  LinkedIn `linkedin.com/in/gian-carlos-dos-santos-`, WhatsApp via link
+  `wa.me/5531999187042`, e-mail `giansantos.carlos@gmail.com`. Substitui os
+  placeholders usados anteriormente (FR-004, FR-005).
 
 ## Assumptions
 
 - A lista completa de skills será fornecida pelo usuário em etapa posterior; a
   seção deve ser estruturada para crescer sem mudança de layout.
-- O número de WhatsApp e a URL do LinkedIn serão fornecidos pelo usuário; até
-  lá, usam-se valores de placeholder claramente marcados como pendentes.
 - O xadrez é tratado como um destaque visual/pessoal (bio), não uma
   funcionalidade interativa — não é um jogo jogável nesta especificação.
 - Conforme a Constitution (Princípio II), não há requisito de suporte a
