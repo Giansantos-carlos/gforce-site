@@ -17,8 +17,20 @@ export interface ContactChannel {
   href: string
 }
 
-export interface RoadmapTopic {
+export interface RoadmapResource {
+  title: string
+  url: string
+}
+
+export interface RoadmapItem {
+  title: string
+  description: string
+  tags: string[]
+  resources: RoadmapResource[]
+}
+
+export interface RoadmapCategory {
   title: string
   status: string
-  items: string[]
+  items: RoadmapItem[]
 }
