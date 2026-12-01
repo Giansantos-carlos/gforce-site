@@ -1,5 +1,7 @@
 # GForce System — Site Portfólio
 
+🔗 **Site no ar**: [gforce-five.vercel.app](https://gforce-five.vercel.app/)
+
 Portfólio pessoal de Gian, construído com **Spec-Driven Development (SDD)** usando o [spec-kit](https://github.com/github/spec-kit).
 
 ## O que é Spec-Driven Development
@@ -45,7 +47,8 @@ specs/
 - [x] Specify — [001-portfolio-landing-page](specs/001-portfolio-landing-page/spec.md)
 - [x] Plan — [plan.md](specs/001-portfolio-landing-page/plan.md) (React + TypeScript + Vite, deploy Vercel)
 - [x] Tasks — [tasks.md](specs/001-portfolio-landing-page/tasks.md) (34 tarefas, 4 user stories)
-- [x] Implement — 33/34 tarefas feitas; falta só T034 (conectar o repo a um projeto Vercel, exige acesso à sua conta)
+- [x] Implement — 34/34 tarefas feitas. Deploy ao vivo em [gforce-five.vercel.app](https://gforce-five.vercel.app/)
+- [x] Observabilidade — visitas e cliques rastreados via Vercel Web Analytics (habilitar a aba Analytics no dashboard do projeto)
 
 ## Rodando localmente
 

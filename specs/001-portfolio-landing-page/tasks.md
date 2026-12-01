@@ -145,7 +145,7 @@ Single project (conforme plan.md): `src/`, `tests/` na raiz do repositório.
 - [x] T031 [P] Checar contraste de cores manualmente no navegador (per research.md D4, Constitution Princípio IV)
 - [x] T032 Rodar validação completa de `specs/001-portfolio-landing-page/quickstart.md` (dev, test, build, preview)
 - [x] T033 [P] Atualizar `README.md` marcando "Implement" como concluído
-- [ ] T034 Conectar o repositório a um projeto Vercel, output `dist/` (Constitution Princípio V, Restrições Técnicas)
+- [x] T034 Conectar o repositório a um projeto Vercel, output `dist/` (Constitution Princípio V, Restrições Técnicas) — no ar em https://gforce-five.vercel.app/
 
 ---
 
