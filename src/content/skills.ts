@@ -1,4 +1,17 @@
 import type { SkillItem } from './types'
 
-// TODO: lista completa pendente — Gian vai fornecer depois (ver spec.md, Assumptions)
-export const skills: SkillItem[] = []
+export const skills: SkillItem[] = [
+  { name: 'Rust' },
+  { name: 'Java' },
+  { name: 'Python' },
+  { name: 'Spring' },
+  { name: 'Kafka' },
+  { name: 'AWS' },
+  { name: 'GCP' },
+  { name: 'New Relic' },
+  { name: 'Sistemas Distribuídos' },
+  { name: 'Observabilidade' },
+  { name: 'Arquitetura de Sistemas' },
+  { name: 'Engenharia de IA' },
+  { name: 'Gestão de Pessoas' },
+]

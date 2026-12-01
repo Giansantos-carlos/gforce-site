@@ -173,6 +173,13 @@ marca, próximo a um texto que menciona o hobby.
   [`brand/logo.svg`](../../brand/logo.svg)): hexágono branco com a letra "G"
   centralizada, acompanhado do wordmark "GFORCE SYSTEM" em duas linhas.
   Substitui a logo provisória usada anteriormente (FR-007).
+- **Lista de skills** (fornecida em 2026-12-01): Rust, Java, Python, Spring,
+  Kafka, AWS, GCP, New Relic, Sistemas Distribuídos, Observabilidade,
+  Arquitetura de Sistemas, Engenharia de IA e Gestão de Pessoas — populada em
+  `src/content/skills.ts`. Cargos e escala de atuação (Senior Backend/AI
+  Engineer, Arquiteto de Sistemas, People Manager, 100M+ pedidos/mês) foram
+  incorporados à bio em `Hero.tsx` em vez da lista de skills, por se tratarem
+  de papéis/conquistas e não competências técnicas pontuais.
 - **Contato real** (fornecido em 2026-12-01, em `src/content/contact.ts`):
   LinkedIn `linkedin.com/in/gian-carlos-dos-santos-`, WhatsApp via link
   `wa.me/5531999187042`, e-mail `giansantos.carlos@gmail.com`. Substitui os
@@ -180,8 +187,6 @@ marca, próximo a um texto que menciona o hobby.
 
 ## Assumptions
 
-- A lista completa de skills será fornecida pelo usuário em etapa posterior; a
-  seção deve ser estruturada para crescer sem mudança de layout.
 - O xadrez é tratado como um destaque visual/pessoal (bio), não uma
   funcionalidade interativa — não é um jogo jogável nesta especificação.
 - Conforme a Constitution (Princípio II), não há requisito de suporte a
