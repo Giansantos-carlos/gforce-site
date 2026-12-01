@@ -180,11 +180,13 @@ marca, próximo a um texto que menciona o hobby.
   Engineer, Arquiteto de Sistemas, People Manager, 100M+ pedidos/mês) foram
   incorporados à bio em `Hero.tsx` em vez da lista de skills, por se tratarem
   de papéis/conquistas e não competências técnicas pontuais.
+- **Contato real** (fornecido em 2026-12-01, em `src/content/contact.ts`):
+  LinkedIn `linkedin.com/in/gian-carlos-dos-santos-`, WhatsApp via link
+  `wa.me/5531999187042`, e-mail `giansantos.carlos@gmail.com`. Substitui os
+  placeholders usados anteriormente (FR-004, FR-005).
 
 ## Assumptions
 
-- O número de WhatsApp e a URL do LinkedIn serão fornecidos pelo usuário; até
-  lá, usam-se valores de placeholder claramente marcados como pendentes.
 - O xadrez é tratado como um destaque visual/pessoal (bio), não uma
   funcionalidade interativa — não é um jogo jogável nesta especificação.
 - Conforme a Constitution (Princípio II), não há requisito de suporte a
