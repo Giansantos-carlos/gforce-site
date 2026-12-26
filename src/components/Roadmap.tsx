@@ -1,13 +1,18 @@
 import { roadmapCategories } from '../content/roadmap'
 import RoadmapCategoryDiagram from './RoadmapCategoryDiagram'
+import Reveal from './Reveal'
 
 function Roadmap() {
   return (
     <section id="roadmap" className="section">
-      <h2 className="section-title">Roadmap de Estudos</h2>
+      <Reveal as="h2" className="section-title">
+        Roadmap de Estudos
+      </Reveal>
       <div className="roadmap-stack">
         {roadmapCategories.map((category, i) => (
-          <RoadmapCategoryDiagram key={category.title} category={category} number={i + 1} />
+          <Reveal key={category.title}>
+            <RoadmapCategoryDiagram category={category} number={i + 1} />
+          </Reveal>
         ))}
       </div>
     </section>

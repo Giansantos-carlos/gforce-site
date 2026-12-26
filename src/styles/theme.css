@@ -1,12 +1,20 @@
 :root {
-  --bg: #050505;
-  --bg-alt: #0d0d0d;
-  --border: #232323;
-  --green: #39ff14;
-  --red: #8b0000;
-  --red-hover: #b22222;
-  --text: #ffffff;
-  --text-muted: #b5b5b5;
+  --bg: #07050d;
+  --bg-alt: #0e0a1a;
+  --bg-elevated: #161024;
+  --border: #2a2240;
+  --border-strong: #a855f755;
+  --violet: #a855f7;
+  --magenta: #ec4899;
+  --cyan: #22d3ee;
+  --gradient-brand: linear-gradient(90deg, var(--violet), var(--magenta));
+  --gradient-brand-2: linear-gradient(135deg, var(--violet), var(--magenta) 55%, var(--cyan));
+  --text: #f5f3ff;
+  --text-muted: #b0a6c9;
+  --text-faint: #6f6486;
+
+  --font-sans: 'Space Grotesk', system-ui, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace;
 
   font: 18px/145% system-ui, 'Segoe UI', Roboto, sans-serif;
   color: var(--text);
@@ -21,17 +29,29 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   margin: 0;
-  background: var(--bg);
+  background:
+    radial-gradient(60vw 50vh at 85% -5%, rgba(168, 85, 247, 0.16), transparent 60%),
+    radial-gradient(50vw 40vh at 0% 15%, rgba(34, 211, 238, 0.09), transparent 60%),
+    linear-gradient(transparent 95%, rgba(168, 85, 247, 0.05) 95%),
+    linear-gradient(90deg, transparent 95%, rgba(168, 85, 247, 0.05) 95%);
+  background-size: auto, auto, 42px 42px, 42px 42px;
+  background-color: var(--bg);
+  overflow-x: clip;
 }
 
 h1,
 h2,
 h3 {
-  font-family: inherit;
+  font-family: var(--font-sans);
   font-weight: 700;
   color: var(--text);
+  letter-spacing: -0.01em;
 }
 
 p {
@@ -41,4 +61,97 @@ p {
 a {
   color: inherit;
   text-decoration: none;
+}
+
+.text-gradient {
+  background: var(--gradient-brand);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--magenta);
+}
+
+.eyebrow::before {
+  content: '';
+  width: 22px;
+  height: 1px;
+  background: var(--magenta);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--magenta);
+  outline-offset: 3px;
+}
+
+/* Scroll reveal: plain IntersectionObserver + CSS transition, no scroll-linked JS. */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-group > * {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.reveal-group.is-visible > * {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-group.is-visible > *:nth-child(1) { transition-delay: 0ms; }
+.reveal-group.is-visible > *:nth-child(2) { transition-delay: 60ms; }
+.reveal-group.is-visible > *:nth-child(3) { transition-delay: 120ms; }
+.reveal-group.is-visible > *:nth-child(4) { transition-delay: 180ms; }
+.reveal-group.is-visible > *:nth-child(5) { transition-delay: 240ms; }
+.reveal-group.is-visible > *:nth-child(6) { transition-delay: 300ms; }
+.reveal-group.is-visible > *:nth-child(7) { transition-delay: 360ms; }
+.reveal-group.is-visible > *:nth-child(8) { transition-delay: 420ms; }
+.reveal-group.is-visible > *:nth-child(9) { transition-delay: 480ms; }
+.reveal-group.is-visible > *:nth-child(10) { transition-delay: 540ms; }
+.reveal-group.is-visible > *:nth-child(11) { transition-delay: 600ms; }
+.reveal-group.is-visible > *:nth-child(12) { transition-delay: 660ms; }
+.reveal-group.is-visible > *:nth-child(13) { transition-delay: 720ms; }
+.reveal-group.is-visible > *:nth-child(14) { transition-delay: 780ms; }
+.reveal-group.is-visible > *:nth-child(15) { transition-delay: 840ms; }
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

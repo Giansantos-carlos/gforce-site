@@ -1,5 +1,8 @@
+import { useState } from 'react'
+
 const links = [
   { href: '#sobre', label: 'Sobre' },
+  { href: '#servicos', label: 'Serviços' },
   { href: '#projetos', label: 'Projetos' },
   { href: '#skills', label: 'Skills' },
   { href: '#roadmap', label: 'Roadmap' },
@@ -7,6 +10,8 @@ const links = [
 ]
 
 function Navbar() {
+  const [open, setOpen] = useState(false)
+
   return (
     <header className="navbar">
       <a href="#top" className="navbar-brand">
@@ -15,15 +20,34 @@ function Navbar() {
           <strong>GForce</strong> System
         </span>
       </a>
-      <nav>
-        <ul>
-          {links.map((link) => (
-            <li key={link.href}>
-              <a href={link.href}>{link.label}</a>
-            </li>
-          ))}
-        </ul>
-      </nav>
+      <div className="navbar-links">
+        <nav data-open={open}>
+          <ul>
+            {links.map((link) => (
+              <li key={link.href}>
+                <a href={link.href} onClick={() => setOpen(false)}>
+                  {link.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+        <span className="availability-badge">
+          <span className="availability-dot" aria-hidden="true" />
+          <span className="availability-label">Disponível</span>
+        </span>
+        <button
+          type="button"
+          className="navbar-toggle"
+          aria-label="Abrir menu"
+          aria-expanded={open}
+          onClick={() => setOpen((v) => !v)}
+        >
+          <span />
+          <span />
+          <span />
+        </button>
+      </div>
     </header>
   )
 }

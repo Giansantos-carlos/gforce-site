@@ -1,9 +1,9 @@
 .chess-board {
   display: grid;
   grid-template-columns: repeat(8, 1fr);
-  width: 240px;
-  height: 240px;
-  border: 3px solid var(--green);
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border: 3px solid var(--violet);
   border-radius: 4px;
   overflow: hidden;
 }
@@ -13,5 +13,5 @@
 }
 
 .chess-square--dark {
-  background: #0f2e12;
+  background: #1d1230;
 }

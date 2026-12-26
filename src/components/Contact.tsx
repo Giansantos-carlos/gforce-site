@@ -3,6 +3,7 @@ import { contactChannels } from '../content/contact'
 import LinkedinIcon from './icons/LinkedinIcon'
 import MailIcon from './icons/MailIcon'
 import WhatsappIcon from './icons/WhatsappIcon'
+import Reveal from './Reveal'
 import type { ContactType } from '../content/types'
 
 const iconByType: Record<ContactType, React.ComponentType> = {
@@ -14,8 +15,10 @@ const iconByType: Record<ContactType, React.ComponentType> = {
 function Contact() {
   return (
     <section id="contato" className="section">
-      <h2 className="section-title">Fale Comigo</h2>
-      <div className="contact-links">
+      <Reveal as="h2" className="section-title">
+        Fale Comigo
+      </Reveal>
+      <Reveal className="contact-links reveal-group">
         {contactChannels.map((channel) => {
           const Icon = iconByType[channel.type]
           return (
@@ -32,7 +35,7 @@ function Contact() {
             </a>
           )
         })}
-      </div>
+      </Reveal>
     </section>
   )
 }

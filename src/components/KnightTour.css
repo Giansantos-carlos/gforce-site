@@ -1,0 +1,37 @@
+.knight-tour {
+  position: relative;
+  width: 100%;
+  max-width: 320px;
+  margin: 0 auto;
+}
+
+.knight-piece,
+.knight-trail {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.knight-piece {
+  transition: left 0.6s cubic-bezier(0.4, 0, 0.2, 1), top 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  font-size: clamp(20px, 6vw, 30px);
+  line-height: 1;
+  color: var(--cyan);
+  text-shadow: 0 0 14px rgba(34, 211, 238, 0.85);
+}
+
+.knight-trail {
+  width: 12.5%;
+  height: 12.5%;
+  margin-left: -6.25%;
+  margin-top: -6.25%;
+  background: radial-gradient(circle, rgba(236, 72, 153, 0.55), transparent 70%);
+  border-radius: 4px;
+  transition: opacity 0.4s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .knight-piece {
+    transition: none;
+  }
+}
