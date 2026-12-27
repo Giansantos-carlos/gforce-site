@@ -16,4 +16,9 @@ export const contactChannels: ContactChannel[] = [
     label: 'E-mail',
     href: 'mailto:giansantos.carlos@gmail.com',
   },
+  {
+    type: 'youtube',
+    label: 'YouTube',
+    href: 'https://www.youtube.com/watch?v=nhkqt_xoxcY',
+  },
 ]

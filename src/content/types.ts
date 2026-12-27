@@ -9,7 +9,7 @@ export interface SkillItem {
   name: string
 }
 
-export type ContactType = 'linkedin' | 'whatsapp' | 'email'
+export type ContactType = 'linkedin' | 'whatsapp' | 'email' | 'youtube'
 
 export interface ContactChannel {
   type: ContactType
