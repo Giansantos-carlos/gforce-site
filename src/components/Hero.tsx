@@ -50,6 +50,15 @@ function Hero() {
         </div>
         <div className="hero-visual hero-in" style={{ animationDelay: '150ms' }}>
           <KnightTour />
+          <a
+            href="https://chess-web-beryl.vercel.app/"
+            target="_blank"
+            rel="noreferrer"
+            className="hero-visual-link"
+            onClick={() => track('play_chess_click', { location: 'hero' })}
+          >
+            Vamos jogar uma partida <span aria-hidden="true">♟</span>
+          </a>
         </div>
       </div>
       <div className="hero-stats hero-in" style={{ animationDelay: '360ms' }}>
