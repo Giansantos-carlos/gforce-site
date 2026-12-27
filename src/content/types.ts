@@ -34,3 +34,9 @@ export interface RoadmapCategory {
   status: string
   items: RoadmapItem[]
 }
+
+export interface VideoItem {
+  title: string
+  description: string
+  youtubeId: string
+}

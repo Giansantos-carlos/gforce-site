@@ -139,3 +139,11 @@ export function IconArrowRight({ className }: IconProps) {
     </svg>
   )
 }
+
+export function IconPlay({ className }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" width={24} height={24} fill="currentColor" aria-hidden className={className}>
+      <path d="M8 5.14v13.72c0 .9.98 1.46 1.76.99l11.4-6.86c.76-.46.76-1.56 0-2.02L9.76 4.15C8.98 3.68 8 4.24 8 5.14Z" />
+    </svg>
+  )
+}

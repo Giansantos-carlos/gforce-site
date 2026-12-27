@@ -1,5 +1,6 @@
 import About from './components/About'
 import Contact from './components/Contact'
+import Conteudos from './components/Conteudos'
 import FinalCta from './components/FinalCta'
 import Footer from './components/Footer'
 import Hero from './components/Hero'
@@ -23,6 +24,7 @@ function App() {
         <Skills />
         <Process />
         <Roadmap />
+        <Conteudos />
         <FinalCta />
         <Contact />
       </main>
